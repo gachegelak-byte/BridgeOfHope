@@ -1,0 +1,261 @@
+/bin/bash -c 'set -e
+WORKDIR="bridge-of-hope-staging"
+ZIPNAME="bridge-of-hope.zip"
+rm -rf "$WORKDIR"
+mkdir -p "$WORKDIR/assets/css" "$WORKDIR/assets/images"
+
+cat > "$WORKDIR/index.html" <<'"'"'HTML'"'"'
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bridge Of Hope — Advocacy, Counselling & Community Empowerment (Cameroon)</title>
+  <meta name="description" content="Bridge Of Hope supports the underprivileged in Cameroon through advocacy, pastoral counselling, vocational training and sponsorship programs. Support our work via mobile money or WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bridge Of Hope — Advocacy & Counselling (Cameroon)" />
+  <meta property="og:description" content="Support sponsorship, tailoring training and community outreach programs to empower vulnerable children and families." />
+  <meta property="og:image" content="/assets/images/og-image.jpg" />
+  <meta property="og:url" content="https://bridgeofhope-cameroon.netlify.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://bridgeofhope-cameroon.netlify.app/" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <meta name="theme-color" content="#111827" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Bridge Of Hope",
+    "url": "https://bridgeofhope-cameroon.netlify.app/",
+    "logo": "https://bridgeofhope-cameroon.netlify.app/assets/images/logo.png",
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "telephone": "+237677918085",
+      "contactType": "customer service",
+      "areaServed": "CM"
+    }],
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <img src="/assets/images/logo-placeholder.png" alt="Bridge Of Hope logo" class="logo" />
+      <h1 class="visually-hidden">Bridge Of Hope</h1>
+      <p class="tagline">Advocacy for the Underprivileged • Pastoral Counselling • Consulting • Training</p>
+    </div>
+  </header>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#programs">Programs</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#donate">Donate</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main id="main" role="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <h2 id="hero-heading">Empowering Lives, Restoring Hope</h2>
+      <p>Bridge Of Hope supports the underprivileged through advocacy, counselling, and capacity-building services.</p>
+      <p>
+        <a class="btn" href="#donate">Donate / Support</a>
+        <a class="btn outline" href="#contact">Contact Us</a>
+      </p>
+    </section>
+    <section id="about" class="container" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Bridge Of Hope</h2>
+      <p><strong>Bridge Of Hope</strong> is an advocacy-driven initiative founded by Yonwin Gelak to support the underprivileged through compassionate counselling, leadership development, and community empowerment.</p>
+    </section>
+    <section id="services" class="container" aria-labelledby="services-heading">
+      <h2 id="services-heading">Our Services</h2>
+      <div class="cards" role="list">
+        <article class="card" role="listitem"><h3>Advocacy & Community Support</h3><p>Guidance, referrals, and community interventions.</p></article>
+        <article class="card" role="listitem"><h3>Pastoral Counselling</h3><p>Confidential, faith-informed counselling for individuals, couples and families.</p></article>
+        <article class="card" role="listitem"><h3>Consulting & Capacity Building</h3><p>Training and advisory services for organizations and community groups.</p></article>
+        <article class="card" role="listitem"><h3>Destiny Design & Tailoring Workshop</h3><p>Skills and entrepreneurship training for youth and women.</p></article>
+        <article class="card" role="listitem"><h3>Operation Sponsor 1 Child</h3><p>Sponsorship to ensure vulnerable children access education.</p></article>
+      </div>
+    </section>
+    <section id="programs" class="container" aria-labelledby="programs-heading">
+      <h2 id="programs-heading">Programs & Events</h2>
+      <div class="cards">
+        <div class="card"><h3>Community Advocacy Outreach</h3><p>Monthly visits supporting families with counselling and referrals.</p></div>
+        <div class="card"><h3>Destiny Design & Tailoring Training</h3><p>3–6 month hands-on training for youth and women.</p></div>
+      </div>
+    </section>
+    <section id="gallery" class="container" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Gallery — Our Work in Pictures</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="/assets/images/outreach1.jpg" alt="Community outreach volunteers distributing supplies" width="800" height="480" loading="lazy" />
+          <p><strong>Community Outreach</strong></p>
+        </div>
+        <div class="card">
+          <img src="/assets/images/tailoring.jpg" alt="Group of trainees in a tailoring workshop" width="800" height="480" loading="lazy" />
+          <p><strong>Tailoring Workshop</strong></p>
+        </div>
+        <div class="card">
+          <img src="/assets/images/counselling.jpg" alt="Pastoral counselling session" width="800" height="480" loading="lazy" />
+          <p><strong>Pastoral Counselling</strong></p>
+        </div>
+        <div class="card">
+          <div class="video-wrap" aria-hidden="false">
+            <iframe title="Bridge Of Hope — Field video" width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" frameborder="0" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <p><strong>Field Video</strong></p>
+        </div>
+      </div>
+    </section>
+    <section id="pricing" class="container" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Pricing / Support Packages</h2>
+      <div class="cards">
+        <div class="card pricing"><h3>Starter</h3><p>$50 USD — One-time consultation</p><p>Pay via MTN/Orange MoMo or confirm via WhatsApp.</p></div>
+        <div class="card pricing"><h3>Growth</h3><p>$150 USD — Monthly support</p><p>Pay via MTN/Orange MoMo or confirm via WhatsApp.</p></div>
+        <div class="card pricing"><h3>Premium</h3><p>Custom — Full support (contact us to invoice)</p></div>
+      </div>
+    </section>
+    <section id="donate" class="container" aria-labelledby="donate-heading">
+      <h2 id="donate-heading">Donate / Make Payment</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Sponsor 1 Child</h3>
+          <p><strong>MTN MoMo:</strong> +237 651 225 515</p>
+          <p><strong>Orange MoMo:</strong> +237 655 87 89 81</p>
+          <a class="btn" href="https://wa.me/237677918085?text=Hello%20Bridge%20Of%20Hope,%20I%20want%20to%20support%20Sponsor%201%20Child" target="_blank" rel="noopener noreferrer">Confirm via WhatsApp</a>
+        </div>
+        <div class="card">
+          <h3>Operation One Sewing Machine to a Child</h3>
+          <p><strong>MTN MoMo:</strong> +237 651 225 515</p>
+          <p><strong>Orange MoMo:</strong> +237 655 87 89 81</p>
+          <a class="btn" href="https://wa.me/237677918085?text=Hello%20Bridge%20Of%20Hope,%20I%20want%20to%20support%20Sewing%20Machine%20Project" target="_blank" rel="noopener noreferrer">Confirm via WhatsApp</a>
+        </div>
+        <div class="card">
+          <h3>Destiny Design & Tailoring Workshop</h3>
+          <p>Contact our Managing Director to donate or sponsor training:</p>
+          <a class="btn" href="https://wa.me/237678279480" target="_blank" rel="noopener noreferrer">Contact MD via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+    <section id="testimonials" class="container" aria-labelledby="testimonials-heading">
+      <h2 id="testimonials-heading">Success Stories & Testimonials</h2>
+      <div class="cards">
+        <div class="card"><p>“Through Operation Sponsor 1 Child, my son returned to school with hope and confidence.”</p><p><strong>— Parent, Community Beneficiary</strong></p></div>
+        <div class="card"><p>“The tailoring training gave me skills and dignity.”</p><p><strong>— Tailoring Workshop Trainee</strong></p></div>
+      </div>
+    </section>
+    <section id="contact" class="container" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p><strong>WhatsApp:</strong> +237 677 918 085</p>
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="contact-heading">
+        <input type="hidden" name="form-name" value="contact" />
+        <p class="hidden"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required />
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; <span id="year"></span> Bridge Of Hope</p>
+    <p>Advocacy • Counselling • Consulting • Empowering Lives</p>
+    <a class="whatsapp-floating" href="https://wa.me/237677918085" target="_blank" rel="noopener noreferrer" aria-label="Chat via WhatsApp">WhatsApp</a>
+  </footer>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
+HTML
+
+cat > "$WORKDIR/assets/css/styles.css" <<'"'"'CSS'"'"'
+:root{--bg:#f9fafb;--dark:#1f2933;--accent:#111827;--muted:#6b7280;--white:#fff;--focus:3px solid #ffbf47}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial;line-height:1.5;color:var(--dark);background:var(--bg)}
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden} .skip-link:focus{left:12px;top:12px;width:auto;height:auto;padding:8px 12px;background:#111827;color:#fff;border-radius:6px;z-index:9999}
+.site-header{background:linear-gradient(135deg,#111827,#1f2933);color:#fff;padding:28px 12px;text-align:center}.header-inner{max-width:1100px;margin:auto}.logo{height:64px;width:auto;display:block;margin:0 auto 8px}.tagline{margin:0;opacity:0.95}
+.site-nav{background:#111827;text-align:center;padding:10px}.site-nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:600}.site-nav a:focus{outline:var(--focus)}
+.container{padding:48px 20px;max-width:1100px;margin:auto}.hero{text-align:center;padding:48px 20px}.hero h2{font-size:2rem;margin:0 0 12px}.btn{display:inline-block;background:var(--dark);color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}.btn.outline{background:transparent;border:2px solid var(--dark);color:var(--dark)}.btn:focus{outline:var(--focus)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:18px}.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}.pricing{border:2px solid var(--dark)}
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
+form label{display:block;margin:8px 0 4px;font-weight:600}form input,form textarea{width:100%;padding:10px;border-radius:6px;border:1px solid #d1d5db}form input:focus,form textarea:focus{outline:var(--focus)}
+.site-footer{background:#111827;color:#fff;text-align:center;padding:22px 12px}.whatsapp-floating{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:12px 14px;border-radius:999px;text-decoration:none;font-weight:700}
+@media (min-width:720px){.hero h2{font-size:2.4rem}}
+CSS
+
+cat > "$WORKDIR/_headers" <<'"'"'HDR'"'"'
+/*
+Add security and caching headers via Netlify
+*/
+# Security headers
+/* All files */
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Feature-Policy: vibrate 'none'; geolocation 'none'
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'self' https:; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' https://www.youtube.com https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline';
+  Cache-Control: public, max-age=31536000
+HDR
+
+cat > "$WORKDIR/_redirects" <<'"'"'RDR'"'"'
+# Netlify redirects / rewrites (none required yet)
+RDR
+
+cat > "$WORKDIR/sitemap.xml" <<'"'"'SIT'"'"'
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bridgeofhope-cameroon.netlify.app/</loc><priority>1.00</priority></url>
+  <url><loc>https://bridgeofhope-cameroon.netlify.app/#about</loc><priority>0.80</priority></url>
+  <url><loc>https://bridgeofhope-cameroon.netlify.app/#programs</loc><priority>0.64</priority></url>
+</urlset>
+SIT
+
+cat > "$WORKDIR/README.md" <<'"'"'RDM'"'"'
+# Bridge Of Hope — Static site (Netlify-ready)
+This repo contains a small accessible static site ready for Netlify. It includes:
+- Accessible HTML with Netlify Forms enabled
+- SEO meta tags, Open Graph and JSON-LD Organization schema
+- Security headers for Netlify (_headers)
+- Optimized layout and lazy-loading for images
+
+How to push to your GitHub repository (example)
+1. Create a GitHub repo named `bridge-of-hope` (public or private).
+2. On your machine, create project folder and add files above, or clone an empty repo and copy files.
+
+Commands to push:
+git init
+git add .
+git commit -m "Initial: accessible static site for Bridge Of Hope"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/bridge-of-hope.git
+git push -u origin main
+
+Deploy on Netlify (quick)
+1. Log in to Netlify and click "Add new site" → "Import from Git".
+2. Connect GitHub, pick the `bridge-of-hope` repo and branch `main`.
+3. Build settings: None needed for plain static site (leave build command empty, publish directory `/`).
+4. Deploy site. Netlify will provide a live URL. To use a custom domain, add it in Site settings → Domain management.
+
+Netlify Forms: contact form is enabled via `data-netlify="true"` and `form-name`. View submissions in Netlify dashboard (Forms tab).
+RDM
+
+echo "Downloading placeholder images..."
+curl -s -L "https://via.placeholder.com/400x100.png?text=Bridge+Of+Hope+Logo" -o "$WORKDIR/assets/images/logo-placeholder.png"
+curl -s -L "https://via.placeholder.com/800x480.png?text=Outreach+Image" -o "$WORKDIR/assets/images/outreach1.jpg"
+curl -s -L "https://via.placeholder.com/800x480.png?text=Tailoring+Workshop" -o "$WORKDIR/assets/images/tailoring.jpg"
+curl -s -L "https://via.placeholder.com/800x480.png?text=Counselling+Session" -o "$WORKDIR/assets/images/counselling.jpg"
+curl -s -L "https://via.placeholder.com/1200x630.png?text=OG+Image" -o "$WORKDIR/assets/images/og-image.jpg"
+
+echo "Creating ZIP archive..."
+rm -f "$ZIPNAME"
+cd "$WORKDIR"
+zip -r "../$ZIPNAME" . > /dev/null
+cd ..
+echo "Created: $ZIPNAME"
+ls -lh "$ZIPNAME"
+
+  
